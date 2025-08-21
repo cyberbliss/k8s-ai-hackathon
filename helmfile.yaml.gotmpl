@@ -1,0 +1,55 @@
+repositories:
+- name: online-boutique
+  url: us-docker.pkg.dev/online-boutique-ci/charts
+  oci: true
+- name: kubeshark
+  url: https://helm.kubeshark.co
+
+---
+helmDefaults:
+  wait: true
+  timeout: 300
+---
+environments:
+  default:
+    values:
+      - obVersion: "0.10.3"
+---
+
+releases:
+- name: online-boutique
+  namespace: online-boutique
+  chart: online-boutique/onlineboutique
+  version: {{ .Values.obVersion }}
+  values:
+  - cartDatabase:
+      inClusterRedis:
+        publicRepository: false
+  - frontend:
+      externalService: false
+  strategicMergePatches:
+  - apiVersion: apps/v1
+    kind: Deployment
+    metadata:
+      name: redis-cart
+      namespace: online-boutique
+    spec:
+      template:
+        spec:
+          containers:
+          - name: redis
+            image: redis:alpine
+- name: kubeshark
+  namespace: kubeshark
+  chart: kubeshark/kubeshark
+  version: "52.8.1"
+  values:
+  - release:
+      namespace: kubeshark
+  - supportChatEnabled: false
+  - tap:
+      namespaces:
+      - online-boutique
+      excludedNamespaces:
+      - kube-system
+      - kube-public
