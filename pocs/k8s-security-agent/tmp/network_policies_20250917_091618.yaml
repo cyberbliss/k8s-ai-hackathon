@@ -1,0 +1,454 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833631'
+    network-policy-agent/generated-from: security-best-practice
+  labels:
+    managed-by: network-policy-agent
+    policy-type: default-deny
+    traffic-direction: ingress
+  name: default-deny-all-ingress
+  namespace: online-boutique
+spec:
+  podSelector: {}
+  policyTypes:
+  - Ingress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833660'
+    network-policy-agent/generated-from: security-best-practice
+  labels:
+    managed-by: network-policy-agent
+    policy-type: default-deny
+    traffic-direction: egress
+  name: default-deny-all-egress
+  namespace: online-boutique
+spec:
+  podSelector: {}
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833665'
+    network-policy-agent/generated-from: security-best-practice
+  labels:
+    managed-by: network-policy-agent
+    policy-type: essential-allow
+    traffic-direction: egress
+  name: allow-dns-egress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 53
+      protocol: UDP
+    - port: 53
+      protocol: TCP
+    to:
+    - namespaceSelector:
+        matchLabels:
+          name: kube-system
+  podSelector: {}
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833698'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: intra_namespace
+    managed-by: network-policy-agent
+    risk-level: low
+  name: allow-frontend-to-cartservice-egress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 7070
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: cartservice
+  podSelector:
+    matchLabels:
+      app: frontend
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833713'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: intra_namespace
+    managed-by: network-policy-agent
+    risk-level: low
+  name: allow-cartservice-from-frontend-ingress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 7070
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: cartservice
+  podSelector:
+    matchLabels:
+      app: frontend
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833724'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: intra_namespace
+    managed-by: network-policy-agent
+    risk-level: high
+  name: allow-cartservice-to-redis-egress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 6379
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: redis
+  podSelector:
+    matchLabels:
+      app: cartservice
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833733'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: intra_namespace
+    managed-by: network-policy-agent
+    risk-level: high
+  name: allow-redis-from-cartservice-ingress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 6379
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: redis
+  podSelector:
+    matchLabels:
+      app: cartservice
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833744'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: intra_namespace
+    managed-by: network-policy-agent
+    risk-level: high
+  name: allow-productcatalogservice-to-mysql-db-egress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 3306
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: mysql-db
+  podSelector:
+    matchLabels:
+      app: productcatalogservice
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833755'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: intra_namespace
+    managed-by: network-policy-agent
+    risk-level: high
+  name: allow-mysql-db-from-productcatalogservice-ingress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 3306
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: mysql-db
+  podSelector:
+    matchLabels:
+      app: productcatalogservice
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833765'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: cross_namespace
+    managed-by: network-policy-agent
+    risk-level: medium
+  name: allow-monitoring-agent-to-frontend-egress
+  namespace: monitoring
+spec:
+  egress:
+  - ports:
+    - port: 8080
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: frontend
+  podSelector:
+    matchLabels:
+      app: monitoring-agent
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833775'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: cross_namespace
+    managed-by: network-policy-agent
+    risk-level: medium
+  name: allow-frontend-from-monitoring-agent-ingress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 8080
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: frontend
+  podSelector:
+    matchLabels:
+      app: monitoring-agent
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833783'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: system_traffic
+    managed-by: network-policy-agent
+    risk-level: low
+  name: allow-kube-dns-to-frontend-egress
+  namespace: kube-system
+spec:
+  egress:
+  - ports:
+    - port: 53
+      protocol: UDP
+    to:
+    - podSelector:
+        matchLabels:
+          app: frontend
+  podSelector:
+    matchLabels:
+      app: kube-dns
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833793'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: system_traffic
+    managed-by: network-policy-agent
+    risk-level: low
+  name: allow-frontend-from-kube-dns-ingress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 53
+      protocol: UDP
+    to:
+    - podSelector:
+        matchLabels:
+          app: frontend
+  podSelector:
+    matchLabels:
+      app: kube-dns
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833803'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: intra_namespace
+    managed-by: network-policy-agent
+    risk-level: low
+  name: allow-recommendationservice-to-productcatalogservice-egress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 3550
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: productcatalogservice
+  podSelector:
+    matchLabels:
+      app: recommendationservice
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833814'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: intra_namespace
+    managed-by: network-policy-agent
+    risk-level: low
+  name: allow-productcatalogservice-from-recommendationservice-ingress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 3550
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: productcatalogservice
+  podSelector:
+    matchLabels:
+      app: recommendationservice
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833825'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: external_traffic
+    managed-by: network-policy-agent
+    risk-level: medium
+  name: allow-shippingservice-to-external-shipping-api-egress
+  namespace: online-boutique
+spec:
+  egress:
+  - ports:
+    - port: 443
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: external-shipping-api
+  podSelector:
+    matchLabels:
+      app: shippingservice
+  policyTypes:
+  - Egress
+
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  annotations:
+    network-policy-agent/generated-at: '2025-09-17T09:16:18.833835'
+    network-policy-agent/generated-from: kubeshark-analysis
+  labels:
+    communication-type: external_traffic
+    managed-by: network-policy-agent
+    risk-level: medium
+  name: allow-external-shipping-api-from-shippingservice-ingress
+  namespace: external
+spec:
+  egress:
+  - ports:
+    - port: 443
+      protocol: TCP
+    to:
+    - podSelector:
+        matchLabels:
+          app: external-shipping-api
+  podSelector:
+    matchLabels:
+      app: shippingservice
+  policyTypes:
+  - Egress

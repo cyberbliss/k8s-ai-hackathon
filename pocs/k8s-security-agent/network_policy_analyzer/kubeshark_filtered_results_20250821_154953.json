@@ -1,0 +1,2218 @@
+{
+  "test_info": {
+    "url": "ws://127.0.0.1:8899/api/wsFull",
+    "namespace": "online-boutique",
+    "duration": 5,
+    "timestamp": "2025-08-21T15:49:53.735470"
+  },
+  "responses": [
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000111.pcap-620",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.7",
+          "port": "7070",
+          "name": "cartservice-7fc8f4c7f6-rzpsz",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "cartservice",
+            "pod-template-hash": "7fc8f4c7f6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.715033"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000183.pcap-486",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.96.25.79",
+          "port": "3550",
+          "name": "productcatalogservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.715542"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000184.pcap-486",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.14",
+          "port": "3550",
+          "name": "productcatalogservice-5f4f7969b4-8lr88",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "productcatalogservice",
+            "pod-template-hash": "5f4f7969b4"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.715992"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000050.pcap-407",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.48.165",
+          "port": "9555",
+          "name": "adservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.716471"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000051.pcap-407",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.11",
+          "port": "9555",
+          "name": "adservice-54fdcb4646-xsq45",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "adservice",
+            "pod-template-hash": "54fdcb4646"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.717501"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000266.pcap-74",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38040",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.718043"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000265.pcap-74",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38040",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.718567"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000319.pcap-85",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38064",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.719106"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000318.pcap-85",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38064",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.719497"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000110.pcap-621",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.116.167",
+          "port": "7070",
+          "name": "cartservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.719887"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000111.pcap-621",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.7",
+          "port": "7070",
+          "name": "cartservice-7fc8f4c7f6-rzpsz",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "cartservice",
+            "pod-template-hash": "7fc8f4c7f6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.720258"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000050.pcap-408",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.48.165",
+          "port": "9555",
+          "name": "adservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.720667"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000051.pcap-408",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.11",
+          "port": "9555",
+          "name": "adservice-54fdcb4646-xsq45",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "adservice",
+            "pod-template-hash": "54fdcb4646"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.721350"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000318.pcap-86",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38064",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.721704"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000319.pcap-86",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38064",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.722161"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000001616.pcap-0",
+        "src": {
+          "ip": "10.244.0.1",
+          "port": "55144",
+          "name": "",
+          "namespace": ""
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.722554"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000185.pcap-65",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33820",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:48.999676"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000290.pcap-63",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33820",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.001331"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000111.pcap-622",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.7",
+          "port": "7070",
+          "name": "cartservice-7fc8f4c7f6-rzpsz",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "cartservice",
+            "pod-template-hash": "7fc8f4c7f6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.006506"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000110.pcap-622",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.116.167",
+          "port": "7070",
+          "name": "cartservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.007167"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000051.pcap-409",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.11",
+          "port": "9555",
+          "name": "adservice-54fdcb4646-xsq45",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "adservice",
+            "pod-template-hash": "54fdcb4646"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.031028"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000050.pcap-409",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.48.165",
+          "port": "9555",
+          "name": "adservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.031474"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000290.pcap-64",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33820",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.031967"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000185.pcap-66",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33820",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.033034"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000110.pcap-623",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.116.167",
+          "port": "7070",
+          "name": "cartservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.283307"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000111.pcap-623",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.7",
+          "port": "7070",
+          "name": "cartservice-7fc8f4c7f6-rzpsz",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "cartservice",
+            "pod-template-hash": "7fc8f4c7f6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.284495"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000183.pcap-487",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.96.25.79",
+          "port": "3550",
+          "name": "productcatalogservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.285957"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000184.pcap-487",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.14",
+          "port": "3550",
+          "name": "productcatalogservice-5f4f7969b4-8lr88",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "productcatalogservice",
+            "pod-template-hash": "5f4f7969b4"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.287212"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000166.pcap-68",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33816",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.301535"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000305.pcap-80",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33816",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:49.302198"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000300.pcap-79",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38056",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.180133"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000299.pcap-79",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38056",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.181642"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000110.pcap-624",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.116.167",
+          "port": "7070",
+          "name": "cartservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.185930"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000111.pcap-624",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.7",
+          "port": "7070",
+          "name": "cartservice-7fc8f4c7f6-rzpsz",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "cartservice",
+            "pod-template-hash": "7fc8f4c7f6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.187814"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000183.pcap-488",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.96.25.79",
+          "port": "3550",
+          "name": "productcatalogservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.192604"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000184.pcap-488",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.14",
+          "port": "3550",
+          "name": "productcatalogservice-5f4f7969b4-8lr88",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "productcatalogservice",
+            "pod-template-hash": "5f4f7969b4"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.193670"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000051.pcap-410",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.11",
+          "port": "9555",
+          "name": "adservice-54fdcb4646-xsq45",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "adservice",
+            "pod-template-hash": "54fdcb4646"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.205138"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000050.pcap-410",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.48.165",
+          "port": "9555",
+          "name": "adservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.205351"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000212.pcap-89",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33842",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.845867"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000239.pcap-85",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33842",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.846546"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000111.pcap-625",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.7",
+          "port": "7070",
+          "name": "cartservice-7fc8f4c7f6-rzpsz",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "cartservice",
+            "pod-template-hash": "7fc8f4c7f6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.853108"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000110.pcap-625",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.116.167",
+          "port": "7070",
+          "name": "cartservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.853895"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000001624.pcap-0",
+        "src": {
+          "ip": "10.244.0.1",
+          "port": "40836",
+          "name": "",
+          "namespace": ""
+        },
+        "dst": {
+          "ip": "10.244.0.6",
+          "port": "8080",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.868203"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000001625.pcap-0",
+        "src": {
+          "ip": "10.244.0.1",
+          "port": "39794",
+          "name": "",
+          "namespace": ""
+        },
+        "dst": {
+          "ip": "10.244.0.12",
+          "port": "8080",
+          "name": "emailservice-7d4b8cd7d6-z96f8",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "emailservice",
+            "pod-template-hash": "7d4b8cd7d6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.881485"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000050.pcap-411",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.48.165",
+          "port": "9555",
+          "name": "adservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.913774"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000051.pcap-411",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.11",
+          "port": "9555",
+          "name": "adservice-54fdcb4646-xsq45",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "adservice",
+            "pod-template-hash": "54fdcb4646"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.914354"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000239.pcap-86",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33842",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.915183"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000212.pcap-90",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33842",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:50.916390"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000001629.pcap-0",
+        "src": {
+          "ip": "10.244.0.1",
+          "port": "43286",
+          "name": "",
+          "namespace": ""
+        },
+        "dst": {
+          "ip": "10.244.0.9",
+          "port": "50051",
+          "name": "shippingservice-5565748dc4-ks6p8",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "shippingservice",
+            "pod-template-hash": "5565748dc4"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:51.586442"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000110.pcap-626",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.116.167",
+          "port": "7070",
+          "name": "cartservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.062177"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000111.pcap-626",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.7",
+          "port": "7070",
+          "name": "cartservice-7fc8f4c7f6-rzpsz",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "cartservice",
+            "pod-template-hash": "7fc8f4c7f6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.063031"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000184.pcap-489",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.14",
+          "port": "3550",
+          "name": "productcatalogservice-5f4f7969b4-8lr88",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "productcatalogservice",
+            "pod-template-hash": "5f4f7969b4"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.067463"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000183.pcap-489",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.96.25.79",
+          "port": "3550",
+          "name": "productcatalogservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.068482"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000051.pcap-412",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.11",
+          "port": "9555",
+          "name": "adservice-54fdcb4646-xsq45",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "adservice",
+            "pod-template-hash": "54fdcb4646"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.075999"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000050.pcap-412",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.48.165",
+          "port": "9555",
+          "name": "adservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.076477"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000276.pcap-77",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38048",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.077147"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000275.pcap-77",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "38048",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.077787"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000110.pcap-627",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.116.167",
+          "port": "7070",
+          "name": "cartservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.175520"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000111.pcap-627",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.7",
+          "port": "7070",
+          "name": "cartservice-7fc8f4c7f6-rzpsz",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "cartservice",
+            "pod-template-hash": "7fc8f4c7f6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.176217"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000183.pcap-490",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.96.25.79",
+          "port": "3550",
+          "name": "productcatalogservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.179187"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000184.pcap-490",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.14",
+          "port": "3550",
+          "name": "productcatalogservice-5f4f7969b4-8lr88",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "productcatalogservice",
+            "pod-template-hash": "5f4f7969b4"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.180024"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000050.pcap-413",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.48.165",
+          "port": "9555",
+          "name": "adservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.185026"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000051.pcap-413",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "33182",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.11",
+          "port": "9555",
+          "name": "adservice-54fdcb4646-xsq45",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "adservice",
+            "pod-template-hash": "54fdcb4646"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.185497"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000190.pcap-69",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33826",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.186482"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000218.pcap-65",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33826",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.187012"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000001633.pcap-0",
+        "src": {
+          "ip": "10.244.0.1",
+          "port": "39804",
+          "name": "",
+          "namespace": ""
+        },
+        "dst": {
+          "ip": "10.244.0.12",
+          "port": "8080",
+          "name": "emailservice-7d4b8cd7d6-z96f8",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "emailservice",
+            "pod-template-hash": "7d4b8cd7d6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.602312"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000001634.pcap-0",
+        "src": {
+          "ip": "10.244.0.1",
+          "port": "40838",
+          "name": "",
+          "namespace": ""
+        },
+        "dst": {
+          "ip": "10.244.0.6",
+          "port": "8080",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:52.603349"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000110.pcap-628",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.116.167",
+          "port": "7070",
+          "name": "cartservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:53.213322"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000111.pcap-628",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.7",
+          "port": "7070",
+          "name": "cartservice-7fc8f4c7f6-rzpsz",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "cartservice",
+            "pod-template-hash": "7fc8f4c7f6"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:53.214006"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000183.pcap-491",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.96.25.79",
+          "port": "3550",
+          "name": "productcatalogservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:53.214328"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000184.pcap-491",
+        "src": {
+          "ip": "10.244.0.6",
+          "port": "48016",
+          "name": "recommendationservice-5966b9f59d-76wgs",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "recommendationservice",
+            "pod-template-hash": "5966b9f59d"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.14",
+          "port": "3550",
+          "name": "productcatalogservice-5f4f7969b4-8lr88",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "productcatalogservice",
+            "pod-template-hash": "5f4f7969b4"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:53.215782"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000218.pcap-66",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33826",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.96.171.238",
+          "port": "80",
+          "name": "frontend",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:53.231184"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000190.pcap-70",
+        "src": {
+          "ip": "10.244.0.10",
+          "port": "33826",
+          "name": "loadgenerator-5874c7c55b-kj9f6",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "loadgenerator",
+            "pod-template-hash": "5874c7c55b"
+          }
+        },
+        "dst": {
+          "ip": "10.244.0.16",
+          "port": "8080",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "protocol": {
+          "name": "http",
+          "version": "1.1",
+          "abbr": "HTTP"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:53.232489"
+    },
+    {
+      "type": "streaming_data",
+      "filtered_data": {
+        "id": "172.18.0.2:48999/000000000110.pcap-629",
+        "src": {
+          "ip": "10.244.0.16",
+          "port": "60102",
+          "name": "frontend-54b88b654f-vjp2v",
+          "namespace": "online-boutique",
+          "labels": {
+            "app": "frontend",
+            "pod-template-hash": "54b88b654f"
+          }
+        },
+        "dst": {
+          "ip": "10.96.116.167",
+          "port": "7070",
+          "name": "cartservice",
+          "namespace": "online-boutique"
+        },
+        "protocol": {
+          "name": "http",
+          "version": "2.0",
+          "abbr": "gRPC"
+        }
+      },
+      "timestamp": "2025-08-21T15:49:53.734442"
+    }
+  ]
+}
