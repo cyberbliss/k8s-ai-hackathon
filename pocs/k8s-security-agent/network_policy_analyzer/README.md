@@ -68,18 +68,7 @@ pip install -r requirements.txt
 export GOOGLE_API_KEY="your-google-ai-api-key"
 ```
 
-Create a `tmp` directory under k8s-security-agent for the agent to save fields to:
-
-```
-cd network-policy-enforcer/pocs/k8s-security-agent
-mkdir tmp
-```
-
-### Installation
-```bash
-git clone <repo>
-cd network-policy-enforcer/pocs/k8s-security-agent/
-```
+or copy `.env.example` to `.env` and update the GOOGLE_API_KEY value.
 
 ## 💻 Running the Agent
 
@@ -100,13 +89,17 @@ cd ./network-policy-enforcer/pocs/k8s-security-agent/
 # Start web server
 adk web
 ```
-Then open: **http://localhost:8000**
+Then open: **http://localhost:8000** and select the Network_Policy_Agent to run.
 
 ## 📝 Usage Examples
 
+### Example Web session prompt
+
+`Analyze the traffic data in network_policy_analyzer/kubeshark_processed_data.json and generate network policies`
+
 ### Example Terminal Session
 ```bash
-👤 You: Please analyze the kubeshark data at ../example-output/kubeshark-data.json and generate network policies
+👤 You: Please analyze the kubeshark data at network_policy_analyzer/kubeshark_processed_data.json and generate network policies
 
 🤖 Agent: I'll help you analyze the Kubeshark traffic data and generate comprehensive NetworkPolicy resources. Let me start by loading the data from your specified file.
 
